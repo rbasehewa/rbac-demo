@@ -2,8 +2,8 @@
 
 A full-stack demonstration of Role-Based Access Control (RBAC) using Auth0, .NET 8 Web API, and React.
 
-<!-- ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat&logo=dotnet)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)
+![.NET](https://github.com/rbasehewa/rbac-demo/blob/8b3f87bdd006622d8d269698c467957e1a2254dc/media/Swagger.png)
+<!-- ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)
 ![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat&logo=auth0) -->
 
 ## 📋 What We Built
