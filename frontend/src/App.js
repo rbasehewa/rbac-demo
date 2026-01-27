@@ -26,13 +26,13 @@ function App() {
     return (
       <div className="login-screen">
         <div className="login-card">
-          <h1>🔐 RBAC Demo</h1>
+          <h1>RBAC Demo</h1>
           <p>Role-Based Access Control with Auth0</p>
           <button 
             onClick={() => loginWithRedirect()}
             className="btn-login"
           >
-            🚀 Login with Auth0
+            Login with Auth0
           </button>
           <div className="login-info">
             <h3>Test Accounts:</h3>
