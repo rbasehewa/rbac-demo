@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Auth0 Test</title>
+</head>
+<body>
+    <h1>Auth0 Direct Test</h1>
+    <button id="testBtn">Test Auth0 Redirect</button>
+    <div id="result"></div>
+
+    <script>
+        document.getElementById('testBtn').addEventListener('click', function() {
+            const domain = 'dev-yxif5jhpjgzefvjg.us.auth0.com';
+            const clientId = 'uZ6Wu11Ye8FwekvJlu5UTn1v1YCHT4RK';
+            const redirectUri = 'http://localhost:3000';
+            const audience = 'https://rbac-demo-api';
+
+            const authUrl = `https://${domain}/authorize?` +
+                `response_type=code&` +
+                `client_id=${clientId}&` +
+                `redirect_uri=${encodeURIComponent(redirectUri)}&` +
+                `audience=${encodeURIComponent(audience)}&` +
+                `scope=openid profile email`;
+
+            console.log('Redirecting to:', authUrl);
+            document.getElementById('result').innerHTML =
+                '<p>Redirecting to Auth0...</p>' +
+                '<p><a href="' + authUrl + '" target="_blank">Click here if not redirected</a></p>';
+
+            window.location.href = authUrl;
+        });
+    </script>
+</body>
+</html>

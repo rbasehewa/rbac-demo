@@ -1,0 +1,33 @@
+**File: `RBAC-demo/.gitignore`**
+```
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+backend/RbacDemo.API/bin/
+backend/RbacDemo.API/obj/
+frontend/build/
+
+# Environment variables
+.env
+frontend/.env
+
+# Database
+backend/RbacDemo.API/*.db
+backend/RbacDemo.API/*.db-shm
+backend/RbacDemo.API/*.db-wal
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
